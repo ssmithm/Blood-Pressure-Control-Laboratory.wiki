@@ -40,4 +40,24 @@ Visit occurs at the Clinical Unit that is the PCORnet datamart where the query i
 The 12-month period specified by the query during which clinical data are available in the datamart.
 
 ### Qualifying Visit
+
 [Ambulatory Visit](./Definitions#ambulatory-visit) at the [Clinical Unit of Interest](./Definitions#clinical-unit-of-interest) during the [Measurement Period](./Definitions#measurement-period) by a [Patient with Hypertension](./Definitions#patient-with-hypertension).
+
+## Blood Pressure Measurements (BP)
+
+### Eligible BP Measurement
+
+Blood pressure measurements recorded in the EHR are eligible for use in determining BP control if they are not associated with an inpatient (ENC_TYPE=IP), emergency department (ENC_TYPE=ED or EI), observation stay (ENC_TYPE=OS) encounter, Non-Acute Institutional Stay (ENC_TYPE=IS), or Institutional Professional Consult (ENC_TYPE=IC).  BP measurements not associated with any encounter are usable, as are measurements associated with other types of encounters or encounters where there is missing information (e.g., ENC_TYPE=NI). Association will be determined by ENCOUNTERID matching or if a BP measurement falls between an ADMIT_DATE and DISCHARGE_DATE for encounter types to be excluded.
+
+### In Range SBP Measurement
+
+SBP measurements must be between 70-250 mmHg (inclusive).  SBP measurements less than 70 mmHg or greater than 250 mmHg are assumed to be errors and were deleted.  
+
+### In Range DBP Measurement
+
+DBP measurements must be between 50-150 mmHg (inclusive).  DBP measurements less than 50 mmHg or greater than 150 mmHg are assumed to be errors and were deleted.  
+
+### Adjusted BP Measurement
+
+* Blood pressure measurements that appear to be out of office are increased by 5 mmHg.  This applies to VITAL_SOURCE=PR and PD.  For example, an SBP measurement of 137 mmHg with VITAL_SOURCE=PR should be adjusted to 142, and would NOT count as being controlled.  Likewise, a DBP measurement of 85 with VITAL_SOURCE=PR should be adjusted to 90 and would not count as being controlled.  
+* Blood pressure measurements that appear to be in office or unknown are not increased. This applies to VITAL_SOURCE=HC and NI.
