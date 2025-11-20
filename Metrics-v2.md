@@ -1,6 +1,4 @@
-# Metrics
-
-## Patient-Based Metrics
+# Patient-Based Metrics
 
 [Blood Pressure Control (CMS165v11), % of patients]()
 
