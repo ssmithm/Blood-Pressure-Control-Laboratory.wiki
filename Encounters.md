@@ -14,7 +14,7 @@ Visit occurs at the Clinical Unit that is the PCORnet datamart where the query i
 
 ## Measurement Period
 
-The 12-month period specified by the query during which clinical data are available in the datamart .
+The 12-month period specified by the query during which clinical data are available in the datamart.
 
 ## Qualifying Visit
 
