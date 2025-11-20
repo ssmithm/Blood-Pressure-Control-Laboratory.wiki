@@ -1,6 +1,8 @@
 # Definitions
 
+
 ## Patients
+
 
 ### Patient with Hypertension
 -	At least one [Ambulatory Visit](./Definitions#ambulatory-visit) at the [Clinical Unit of Interest](./Definitions#clinical-unit-of-interest) during the [Measurement Period](./Definitions#measurement-period)
@@ -14,7 +16,10 @@
 -	NOT age 81 years or older by the end of [Measurement Period](./Definitions#measurement-period) with an indication of frailty during the [Measurement Period](./Definitions#measurement-period)
 -	NOT receiving palliative care during the [Measurement Period](./Definitions#measurement-period)
 
+
+
 ## Encounters
+
 
 ### Ambulatory Visit
 
