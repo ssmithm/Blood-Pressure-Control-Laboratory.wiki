@@ -16,10 +16,12 @@
 -	NOT age 81 years or older by the end of [Measurement Period](./Definitions#measurement-period) with an indication of frailty during the [Measurement Period](./Definitions#measurement-period)
 -	NOT receiving palliative care during the [Measurement Period](./Definitions#measurement-period)
 
-
+### Patient with Controlled BP <140/<90
+* On the most recent day (NOT NECESSARILY A VISIT) with an [Eligible](https://github.com/ssmithm/Blood-Pressure-Control-Laboratory/wiki/Definitions/_edit#EligibleBPMeasurement) DBP and [Eligible](https://github.com/ssmithm/Blood-Pressure-Control-Laboratory/wiki/Definitions/_edit#EligibleBPMeasurement) SBP measurement within the [Measurement Period](https://github.com/ssmithm/Blood-Pressure-Control-Laboratory/wiki/Definitions/_edit#MeasurementPeriod)
+  * The lowest [Adjusted](./Definitions/#adjusted-bp-measurement) SBP measurement was <140 mmHg, and
+  * The lowest [Adjusted](./Definitions/#adjusted-bp-measurement) DBP measurement was <90 mmHg
 
 ## Encounters
-
 
 ### Ambulatory Visit
 
