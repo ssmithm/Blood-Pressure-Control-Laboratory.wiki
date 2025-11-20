@@ -8,4 +8,4 @@ This overall measure of BP control implements [CMS165v11](https://ecqi.healthit.
 [Patient with Hypertension](./Definitions/#patient-with-hypertension)
 
 ### Numerator
-Patient with Controlled BP <140/<90
+[Patient with Controlled BP <140/<90](https://github.com/ssmithm/Blood-Pressure-Control-Laboratory/wiki/Definitions#patient-with-controlled-bp-14090)
