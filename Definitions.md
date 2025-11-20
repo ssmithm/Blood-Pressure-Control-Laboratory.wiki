@@ -1,7 +1,7 @@
 # Definitions
 
 ## Patient with Hypertension
--	At least one [Ambulatory Visit](https://github.com/ssmithm/Blood-Pressure-Control-Laboratory/wiki/Encounters#AmbulatoryVisit) at the [Clinical Unit of Interest](https://github.com/ssmithm/Blood-Pressure-Control-Laboratory/wiki/Encounters#ClinicalUnitOfInterest) during the [Measurement Period](https://github.com/ssmithm/Blood-Pressure-Control-Laboratory/wiki/Encounters#MeasurementPeriod)
+-	At least one [Ambulatory Visit](https://github.com/ssmithm/Blood-Pressure-Control-Laboratory/wiki/Encounters#ambulatory-visit) at the [Clinical Unit of Interest](./Encounters#clinical-unit-of-interest) during the [Measurement Period](https://github.com/ssmithm/Blood-Pressure-Control-Laboratory/wiki/Encounters#MeasurementPeriod)
 -	Age 18-85 at all times during the [Measurement Period](https://github.com/ssmithm/Blood-Pressure-Control-Laboratory/wiki/Encounters#MeasurementPeriod)
 -	A [Diagnosis of Hypertension](https://github.com/ssmithm/Blood-Pressure-Control-Laboratory/wiki/Diagnoses#Hypertension) during the first six months of the [Measurement Period](https://github.com/ssmithm/Blood-Pressure-Control-Laboratory/wiki/Encounters#MeasurementPeriod) or any time prior to the [Measurement Period](https://github.com/ssmithm/Blood-Pressure-Control-Laboratory/wiki/Encounters#MeasurementPeriod)
 -	NO hospice services given to the patient any time during the [Measurement Period](https://github.com/ssmithm/Blood-Pressure-Control-Laboratory/wiki/Encounters#MeasurementPeriod)
