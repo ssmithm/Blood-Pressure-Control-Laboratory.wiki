@@ -18,4 +18,4 @@ The 12-month period specified by the query during which clinical data are availa
 
 ## Qualifying Visit
 
-[Ambulatory Visit](https://github.com/ssmithm/Blood-Pressure-Control-Laboratory/wiki/Encounters#ambulatory-visit) at the [Clinical Unit of Interest](https://github.com/ssmithm/Blood-Pressure-Control-Laboratory/wiki/Encounters#clinical-unit-of-interest) during the [Measurement Period](https://github.com/ssmithm/Blood-Pressure-Control-Laboratory/wiki/Encounters#measurement-period] by a Patient with Hypertension
+[Ambulatory Visit](https://github.com/ssmithm/Blood-Pressure-Control-Laboratory/wiki/Encounters#ambulatory-visit) at the [Clinical Unit of Interest](https://github.com/ssmithm/Blood-Pressure-Control-Laboratory/wiki/Encounters#clinical-unit-of-interest) during the [Measurement Period](https://github.com/ssmithm/Blood-Pressure-Control-Laboratory/wiki/Encounters#measurement-period) by a Patient with Hypertension
