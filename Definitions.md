@@ -1,6 +1,8 @@
 # Definitions
 
-## Patient with Hypertension
+## Patients
+
+### Patient with Hypertension
 -	At least one [Ambulatory Visit](./Encounters#ambulatory-visit) at the [Clinical Unit of Interest](./Encounters#clinical-unit-of-interest) during the [Measurement Period](./Encounters#measurement-period)
 -	Age 18-85 at all times during the [Measurement Period](./Encounters#measurement-period)
 -	A [Diagnosis of Hypertension](https://github.com/ssmithm/Blood-Pressure-Control-Laboratory/wiki/Diagnoses#Hypertension) during the first six months of the [Measurement Period](./Encounters#measurement-period) or any time prior to the [Measurement Period](./Encounters#measurement-period)
