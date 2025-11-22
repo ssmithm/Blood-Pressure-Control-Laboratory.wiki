@@ -7,3 +7,7 @@ This overall measure of BP control implements [CMS165v11](https://ecqi.healthit.
 ## Numerator
 
 [Patient with Controlled BP <140/<90](./Definitions/#patient-with-controlled-bp-14090)
+
+## Status
+
+Current metric in v2.0.0
