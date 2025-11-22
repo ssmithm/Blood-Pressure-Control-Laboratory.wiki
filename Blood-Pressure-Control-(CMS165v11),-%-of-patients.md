@@ -10,4 +10,4 @@ This overall measure of BP control implements [CMS165v11](https://ecqi.healthit.
 
 ## Status
 
-Current metric in v2.0.0
+Current (v2.0.0)
